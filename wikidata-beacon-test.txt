@@ -1,0 +1,12 @@
+#FORMAT: BEACON
+#PREFIX: http://www.wikidata.org/entity/
+#TARGET: http://www.wikidata.org/entity/{ID}
+#FEED: https://raw.githubusercontent.com/zed-g/BEACON-Test-Cases/refs/heads/main/wikidata-beacon-test.txt
+#CONTACT: foo@example.org
+#INSTITUTION: Test INSTITUTION
+#NAME: Test-BEACON Wikidata
+#DESCRIPTION: Test-BEACON for ingesting and mapping Wikidata URIs
+
+Q6694
+Q1618375
+Q15447620
